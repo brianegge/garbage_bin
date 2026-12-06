@@ -468,7 +468,7 @@ requires-dist = [
     { name = "requests", specifier = ">=2.32.3" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.14.0" },
     { name = "sdnotify", specifier = ">=0.3.2" },
-    { name = "ultralytics", specifier = "==8.4.221" },
+    { name = "ultralytics", specifier = "==8.4.228" },
 ]
 provides-extras = ["dev"]
 
@@ -1477,7 +1477,7 @@ wheels = [
 
 [[package]]
 name = "ultralytics"
-version = "8.4.221"
+version = "8.4.228"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "matplotlib" },
@@ -1493,9 +1493,9 @@ dependencies = [
     { name = "ultralytics-platform" },
     { name = "ultralytics-thop" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8e/1b/988d2b8896e3dd889d293717a7d7b82536615137919d64f0f9fbb5e5b5d1/ultralytics-8.4.221.tar.gz", hash = "sha256:94888be910975d1769fb94aff59fde9a6087c304b71faaec470be893e1c1bbd2", size = 1337241, upload-time = "2026-11-29T19:06:21.301Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5e/6c/15e3a5ab2a831344460a8eec1e3fec1025515139d4ab6910521931a1da6f/ultralytics-8.4.228.tar.gz", hash = "sha256:b39d4128cf894923468e2e22186002bc08dc0f9edd90f2e9b18da10eb8316414", size = 1342506, upload-time = "2026-12-06T01:16:56.098Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cd/94/20f7ae4ec1bf3f0ba37641f504800114b9488f3a9637ddfc0a721b1553af/ultralytics-8.4.221-py3-none-any.whl", hash = "sha256:ae78171bd9ee6d560254b0276c021685c9baf5f7f2349d65184bf9d03d806595", size = 1475500, upload-time = "2026-11-29T19:06:16.484Z" },
+    { url = "https://files.pythonhosted.org/packages/48/96/4f3ef41762ea33866aa2ea5c9339cf59e15f35f30df55ce2872a5caf8b4a/ultralytics-8.4.228-py3-none-any.whl", hash = "sha256:ed9a101e12beacad27cf3d6f029d8d6da79591e31acf308475b9ef216d507321", size = 1482176, upload-time = "2026-12-06T01:16:51.714Z" },
 ]
 
 [[package]]
