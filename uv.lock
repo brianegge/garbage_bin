@@ -468,7 +468,7 @@ requires-dist = [
     { name = "requests", specifier = ">=2.32.3" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.14.0" },
     { name = "sdnotify", specifier = ">=0.3.2" },
-    { name = "ultralytics", specifier = "==8.4.228" },
+    { name = "ultralytics", specifier = "==8.4.236" },
 ]
 provides-extras = ["dev"]
 
@@ -482,31 +482,41 @@ wheels = [
 ]
 
 [[package]]
-name = "httpcore"
-version = "1.0.9"
+name = "httpcore2"
+version = "2.18.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "certifi" },
     { name = "h11" },
+    { name = "truststore" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/06/94/82699a10bca87a5556c9c59b5963f2d039dbd239f25bc2a63907a05a14cb/httpcore-1.0.9.tar.gz", hash = "sha256:6e34463af53fd2ab5d807f399a9b45ea31c3dfa2276f15a2c3f00afff6e176e8", size = 85484, upload-time = "2025-04-24T22:06:22.219Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5b/0a/1876043c01e3b70e99f7191e7ee27d7814ce78c53bbd45192fe49b4b1f1d/httpcore2-2.18.1.tar.gz", hash = "sha256:102fedc5041ea203b7776445c5a3a41566d8225b030a4bb33cd9c7486645cd5e", size = 72736, upload-time = "2026-12-07T12:51:55.224Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl", hash = "sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55", size = 78784, upload-time = "2025-04-24T22:06:20.566Z" },
+    { url = "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl", hash = "sha256:7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252", size = 87299, upload-time = "2026-12-07T12:51:52.188Z" },
 ]
 
 [[package]]
-name = "httpx"
-version = "0.29.0"
+name = "httpx2"
+version = "2.18.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "anyio" },
-    { name = "certifi" },
-    { name = "httpcore" },
+    { name = "anyio", marker = "sys_platform != 'emscripten'" },
+    { name = "httpcore2", marker = "sys_platform != 'emscripten'" },
+    { name = "httpx2-jsfetch", marker = "sys_platform == 'emscripten'" },
     { name = "idna" },
+    { name = "truststore", marker = "sys_platform != 'emscripten'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9a/d5/b4d2c4d397b7c0222635cd069098f232fb5cba31f6749e77b339e263b52c/httpx-0.29.0.tar.gz", hash = "sha256:700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593", size = 141642, upload-time = "2026-11-26T15:58:37.028Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/07/34/15ac43ec1628a2528169ae86189ebdfa59bf7987e75fe3060a858f3c0902/httpx2-2.18.1.tar.gz", hash = "sha256:f88c9d269efd0b6ee4a8e646a58d2729e91deca8573c99b735de5c9623cb58d6", size = 106142, upload-time = "2026-12-07T12:51:56.39Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/82/c6/dddba524648da23345e446e6413530474e19e44122dba752d34ae7c4ae57/httpx-0.29.0-py3-none-any.whl", hash = "sha256:6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1", size = 73532, upload-time = "2026-11-26T15:58:35.703Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl", hash = "sha256:72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372", size = 99428, upload-time = "2026-12-07T12:51:53.786Z" },
+]
+
+[[package]]
+name = "httpx2-jsfetch"
+version = "1.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/cd/c4/0e5636363151a2a1795e0a77617168b9ca438e1748ec05fc9b5687f93d64/httpx2_jsfetch-1.0.tar.gz", hash = "sha256:70a0e3eabfef7cce5ad9c629f7d01ca05e418f586646f4ddf14782e4c1454c60", size = 6872, upload-time = "2026-08-07T00:13:07.492Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/9b/43/832f631d32e4f1211caa2ba368317739fe71f0b8530e4c9d15dc454bac2a/httpx2_jsfetch-1.0-py3-none-any.whl", hash = "sha256:cb916b707601e69a07721aabc8f3f6659be3a6893bc1ff5c6f9e02241df2da32", size = 6382, upload-time = "2026-08-07T00:13:06.567Z" },
 ]
 
 [[package]]
@@ -1458,6 +1468,15 @@ wheels = [
 ]
 
 [[package]]
+name = "truststore"
+version = "0.10.5"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/9f/c5201d42a484c061e528825fc8e2d565f5abd50a4ced6fb7d29c4ec99b2b/truststore-0.10.5.tar.gz", hash = "sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd", size = 28091, upload-time = "2026-10-12T22:27:31.808Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl", hash = "sha256:9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c", size = 19017, upload-time = "2026-10-12T22:27:30.377Z" },
+]
+
+[[package]]
 name = "typing-extensions"
 version = "4.16.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1477,7 +1496,7 @@ wheels = [
 
 [[package]]
 name = "ultralytics"
-version = "8.4.228"
+version = "8.4.236"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "matplotlib" },
@@ -1493,21 +1512,21 @@ dependencies = [
     { name = "ultralytics-platform" },
     { name = "ultralytics-thop" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5e/6c/15e3a5ab2a831344460a8eec1e3fec1025515139d4ab6910521931a1da6f/ultralytics-8.4.228.tar.gz", hash = "sha256:b39d4128cf894923468e2e22186002bc08dc0f9edd90f2e9b18da10eb8316414", size = 1342506, upload-time = "2026-12-06T01:16:56.098Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/04/41/3bf151846924367e599f8b946de729982c75a7c6f18527789922b7b47b0c/ultralytics-8.4.236.tar.gz", hash = "sha256:7369671b5a6df45572a628763ead05beab258aec5e1b43fbc95e0f1e0f5652e0", size = 1362528, upload-time = "2026-12-12T21:57:11.919Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/48/96/4f3ef41762ea33866aa2ea5c9339cf59e15f35f30df55ce2872a5caf8b4a/ultralytics-8.4.228-py3-none-any.whl", hash = "sha256:ed9a101e12beacad27cf3d6f029d8d6da79591e31acf308475b9ef216d507321", size = 1482176, upload-time = "2026-12-06T01:16:51.714Z" },
+    { url = "https://files.pythonhosted.org/packages/50/54/54961c346e6dbf3e2b118bf74bc99ed67c624a68c690bd5336e6658404fe/ultralytics-8.4.236-py3-none-any.whl", hash = "sha256:69cc7210c5048be8e645b25c1b3c68a0953e3bac2995bd1045b614652344c6cf", size = 1503980, upload-time = "2026-12-12T21:57:06.977Z" },
 ]
 
 [[package]]
 name = "ultralytics-platform"
-version = "0.1.136"
+version = "0.2.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "httpx" },
+    { name = "httpx2" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2a/ab/22b424a72e0733c8f89a696199661e2027d19aa4d1e367d64db66d6ce7a0/ultralytics_platform-0.1.136.tar.gz", hash = "sha256:91df2eb32a087e3d34c7871a69e555d5a27a6ff7c19adf397ce751c938e0c3e4", size = 97897, upload-time = "2026-12-06T00:28:07.409Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3c/e0/dfb4844235067dd3d0d623969b31102f19c73d5ccf900e59216696aad0e2/ultralytics_platform-0.2.6.tar.gz", hash = "sha256:6479071e8209973747acb297a48e7c676571a506a58421f4ebefaad01ebeb2e6", size = 99328, upload-time = "2026-12-13T00:32:19.795Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d9/0b/0ce0bb8722e022c052bfebd34fcaeeaf0c7456bb822e22b3fdb9d47307c1/ultralytics_platform-0.1.136-py3-none-any.whl", hash = "sha256:0f9d36853f5f330b831fb1a5c73b06c5f1a377057fc8d2ec558628aa538b1a60", size = 107154, upload-time = "2026-12-06T00:28:06.222Z" },
+    { url = "https://files.pythonhosted.org/packages/36/07/7b77f7b96e98a7a7c45ff6c367f0456ae3599f629153abd079bd9be7ec4a/ultralytics_platform-0.2.6-py3-none-any.whl", hash = "sha256:52c65bb323d86818b1fa09552d51fe011dca8e2eb1207aeebd419d78524a221a", size = 108461, upload-time = "2026-12-13T00:32:18.517Z" },
 ]
 
 [[package]]
